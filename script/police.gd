@@ -9,16 +9,15 @@ var dead := false
 signal player_died
 
 func _ready() -> void:
-	pass
+	animated_sprite_2d.flip_h = true
 
 func _process(delta: float) -> void:
 	position.x += direction * SPEED * delta
 
 
 func _on_timer_timeout() -> void:
-	direction *= - 1
+	direction *= -1
 	animated_sprite_2d.flip_h = !animated_sprite_2d.flip_h
-
 
 func _on_hurt_box_body_entered(body: Node2D) -> void:
 	if dead:

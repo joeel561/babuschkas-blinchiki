@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://cv6qy57xnxxyk" path="res://assets/images/player/Pink_Monster_Jump_8.png" id="4_smehm"]
 [ext_resource type="Texture2D" uid="uid://d00eq251f4k2j" path="res://assets/images/player/Pink_Monster_Run_6.png" id="5_ur7pv"]
 [ext_resource type="AudioStream" uid="uid://dyxynn651glel" path="res://assets/sounds/jump.wav" id="7_fjrip"]
-[ext_resource type="AudioStream" uid="uid://16m7klis7ocr" path="res://assets/sounds/death.wav" id="8_smehm"]
+[ext_resource type="AudioStream" uid="uid://c6p85awpegaqc" path="res://assets/sounds/death.mp3" id="8_smehm"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_y4r1p"]
 atlas = ExtResource("1_qlg0r")

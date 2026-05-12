@@ -29,11 +29,14 @@ func _physics_process(delta: float) -> void:
 		jump_sound.play()
 		
 	var direction := Input.get_axis("left", "right")
-		
-	if direction: 
-		velocity.x = direction * SPEED
-	else: 
-		velocity.x = move_toward(velocity.x, 0, SPEED)
+	
+	var input_velocity_x := direction * SPEED
+	
+	
+	if is_on_floor():
+		input_velocity_x += get_platform_velocity().x
+	
+	velocity.x = input_velocity_x
 			
 	move_and_slide()
 	
